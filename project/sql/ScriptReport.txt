@@ -1,0 +1,56 @@
+Scripts were generated and saved successfully.
+Server: localhost\SQLEXPRESS
+Database: AutoRentDB
+Objects: Script the entire database and all database objects
+Destination: Save to a single script file
+Path: C:\Users\ENG0NASR\Documents\script.sql
+Encoding: Unicode
+Overwrite existing files: Yes
+
+Advanced scripting options
+General - ANSI Padding: False
+General - Append to File: False
+General - Check for object existence: False
+General - Continue scripting on Error: False
+General - Convert UDDTs to Base Types: False
+General - Generate Script for Dependent Objects: True
+General - Include Descriptive Headers: True
+General - Include Scripting Parameters Header: False
+General - Include system constraint names: False
+General - Include unsupported statements: False
+General - Schema qualify object names.: True
+General - Script Bindings: False
+General - Script Collation: False
+General - Script Defaults: True
+General - Script DROP and CREATE: Script CREATE
+General - Script Extended Properties: True
+General - Script for Server Version: SQL Server 2025
+General - Script for the database engine edition: Microsoft SQL Server Express Edition
+General - Script for the database engine type: Stand-alone instance
+General - Script Logins: False
+General - Script Object-Level Permissions: False
+General - Script Owner: False
+General - Script Statistics: Do not script statistics
+General - Script USE DATABASE: True
+General - Types of data to script: Schema and data
+Table/View Options - Script Change Tracking: False
+Table/View Options - Script Check Constraints: True
+Table/View Options - Script Data Compression Options: True
+Table/View Options - Script Foreign Keys: True
+Table/View Options - Script Full-Text Indexes: False
+Table/View Options - Script Indexes: True
+Table/View Options - Script Primary Keys: True
+Table/View Options - Script Triggers: False
+Table/View Options - Script Unique Keys: True
+Table/View Options - Script Xml Compression Options: True
+
+Script generation details
+Getting the list of objects from 'AutoRentDB': Completed
+Preparing AutoRentDB: Completed
+Preparing autorent: Completed
+Preparing dbo.Cars: Completed
+Preparing dbo.Customers: Completed
+Preparing dbo.Rentals: Completed
+Preparing dbo.Returns: Completed
+Preparing dbo.Users: Completed
+Save to file: Completed
